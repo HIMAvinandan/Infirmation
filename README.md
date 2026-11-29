@@ -7,7 +7,7 @@
 **Project state:** Repository exists; README not present at inspected path; current site/source state requires verification.
 **Evidence quality:** Repository existence observed; README absent during inspection and current page/source contents not inspected.
 **Central dossier:** https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/tariff-payment-interface/README.md
-**Source:** Xone `main` @ `b2e20318a172`
+**Source:** Xone `main` @ `cb38c1cc1bc7`
 
 _This managed project-information section is synchronised from Xone. Repository-specific technical instructions below remain maintained at this location._
 <!-- XONE-PROJECT-SYNC:END -->

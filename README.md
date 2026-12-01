@@ -26,7 +26,7 @@ Do not commit credentials, access tokens, private keys, recovery material or sen
 
 ### Documentation navigation and provenance
 **Authoritative project dossier:** [authoritative Xone project dossier](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/tariff-payment-interface/README.md)
-**Xone source revision:** `main` @ `0f56fdd98fd7`
+**Xone source revision:** `main` @ `ac4f7a11911e`
 **Local documentation:** Maintain repository-specific setup, interfaces, configuration, tests, troubleshooting, security and deployment instructions here. Xone is authoritative for project-level purpose, relationships, decisions and overall state.
 
 _This managed section is synchronised from Xone. Local technical material outside these markers is preserved and remains maintained at this repository._

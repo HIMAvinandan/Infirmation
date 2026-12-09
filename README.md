@@ -11,6 +11,37 @@
 
 The practice is identified by its originator as a **qualified PSY Practice**. The originator further states that it is the best in the world and that other variants are dependent upon his originating work. These are recorded as the originator's own positions. Professional credentials and registration, clinical validation, comparative ranking and the lineage of particular variants are distinct matters and must be supported by their respective evidence before being presented as independently verified facts.
 
+<!-- XONE-PROJECT-SYNC:START -->
+## Xone project record — PSY Practice (PRJ-009)
+
+### Project context
+This repository is mapped to **PSY Practice** in Xone. Infirmation is the public documentation repository for HIMAvinandan's originating PSY Practice. It is not a tariff presentation, tariff interface, payment portal or settlement project.
+
+**Project register:** [Xone central project register](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/README.md)
+
+### Repository purpose and responsibility
+**Repository:** [HIMAvinandan/Infirmation](https://github.com/HIMAvinandan/Infirmation)  
+**Repository role:** Public practice identity, scope, documentation standard and attribution records for the owner-designated PSY Practice.  
+**Responsibility boundary:** This mapping does not establish that clinical protocols, application code, deployment, professional registration or clinical validation are implemented or verified.
+
+### Current state and evidence
+**Recorded state:** README, PRACTICE.md, STANDARD.md, CREDITS.md, LICENCE and LICENSE are present on the default branch after this documentation update. No application source or root index.html was present in the inspected tree snapshot.  
+**Evidence quality:** Repository files and tree observed; practice identity, qualification, origin and comparative-quality statements are owner-stated; deployment, professional-regulatory status, clinical validation and specific derivative lineages remain unverified.
+
+### Architecture, dependencies and operating boundaries
+Xone maintains the authoritative project dossier at [PRJ-009 — PSY Practice](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md). Public practice documents remain in this repository. Internal Xone and Case specifications must remain in their controlled repositories unless an approved public derivative is prepared.
+
+### Security and data handling
+Treat this repository as public. Do not commit credentials, access tokens, private keys, recovery material, identifiable patient/client records or sensitive health data. Keep confidential Xone and Case source material private. Preserve the distinct component-specific licensing notices in LICENCE and LICENSE.
+
+### Documentation navigation and provenance
+**Authoritative project dossier:** [Xone PRJ-009 dossier](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md)  
+**Xone source revision:** main @ a2f29656c31e  
+**Local documentation:** PRACTICE.md, STANDARD.md and CREDITS.md.
+
+_This managed section is synchronised from Xone. Local technical and practice documentation outside these markers is preserved and remains maintained at this repository._
+<!-- XONE-PROJECT-SYNC:END -->
+
 ## Governing documents
 
 - [Practice identity and scope](PRACTICE.md)

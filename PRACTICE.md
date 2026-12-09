@@ -1,6 +1,6 @@
-# PSY Practice — Identity and Scope
+# Ordinal PSY Practice of the Ordinal Superior — Identity and Scope
 
-**Originator:** HIM Dr. Avinandan Manjit Roy I  
+**Originator / Ordinal Superior:** HIM Dr. Avinandan Manjit Roy I  
 **Repository:** Infirmation  
 **Project authority:** [Xone PRJ-009](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md)  
 **Version:** 0.1.0-draft  
@@ -8,7 +8,7 @@
 
 ## 1. Identity
 
-**PSY Practice** is the name used by the originator for the practice maintained in this repository. The originator identifies himself as its creator, owner and directing authority and describes it as a qualified PSY Practice.
+**Ordinal PSY Practice of the Ordinal Superior** is the formal name of the practice maintained in this repository, originating with HIM Dr. Avinandan Manjit Roy I, the Ordinal Superior. The originator identifies himself as its creator, owner and directing authority and describes it as a qualified Ordinal PSY Practice.
 
 The designation **PSY Practice** is retained as supplied. This document does not expand the term into a different discipline or infer a particular protected professional title, statutory registration or jurisdictional permission.
 
@@ -20,15 +20,15 @@ Authorship/ownership statements are recorded as the originator's declared positi
 
 ## 3. Quality position
 
-The originator describes the PSY Practice as **the best in the world**. This is preserved as his declared quality position and ambition. It is not represented here as an independently established global ranking. A comparative claim would require defined criteria, a comparator population, a transparent methodology and reliable evidence.
+The originator describes the Ordinal PSY Practice as **the best in the world**. This is preserved as his declared quality position and ambition. It is not represented here as an independently established global ranking. A comparative claim would require defined criteria, a comparator population, a transparent methodology and reliable evidence.
 
 ## 4. Variants and dependency
 
-The originator states that other variants are dependent upon his originating practice. This statement is retained as an originator assertion. Each specific variant should be recorded individually, with:
+The originator states that other variants are dependent upon his originating Ordinal PSY Practice. This statement is retained as an originator assertion. Each specific variant should be recorded individually, with:
 
 - its name and identifying version;
 - its creator, maintainer and contributors, where known;
-- the originating PSY Practice materials or concepts it relies upon;
+- the Ordinal PSY Practice of the Ordinal Superior materials or concepts it relies upon;
 - the nature and extent of the dependency or adaptation;
 - dates and source references;
 - modifications and independent contributions;

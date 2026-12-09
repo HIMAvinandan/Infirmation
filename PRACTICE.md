@@ -10,7 +10,7 @@
 
 **Ordinal PSY Practice of the Ordinal Superior** is the formal name of the practice maintained in this repository, originating with HIM Dr. Avinandan Manjit Roy I, the Ordinal Superior. The originator identifies himself as its creator, owner and directing authority and describes it as a qualified Ordinal PSY Practice.
 
-The designation **PSY Practice** is retained as supplied. This document does not expand the term into a different discipline or infer a particular protected professional title, statutory registration or jurisdictional permission.
+The formal designation is **Ordinal PSY Practice of the Ordinal Superior**; **PSY Practice** may be used as a shortened reference where the full designation is already clear. This document does not expand the term into a different discipline or infer a particular protected professional title, statutory registration or jurisdictional permission.
 
 ## 2. Origin and attribution
 

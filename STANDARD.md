@@ -54,7 +54,7 @@ Each future method/protocol document should state its purpose, version, author, 
 
 Each claimed variant must have an individual lineage record identifying the source version, copied or adapted elements, dates, authors/contributors, changes, dependencies, permissions and supporting evidence. The originator's general statement that variants depend upon the originating practice is recorded, but it does not establish the lineage of every unnamed or unexamined variant.
 
-Do not imply endorsement, affiliation or authorisation merely because a variant references the PSY Practice. Preserve the distinction between source, derivative, independent contribution and unverified resemblance.
+Do not imply endorsement, affiliation or authorisation merely because a variant references the Ordinal PSY Practice of the Ordinal Superior. Preserve the distinction between source, derivative, independent contribution and unverified resemblance.
 
 ## 7. Version and path integrity
 

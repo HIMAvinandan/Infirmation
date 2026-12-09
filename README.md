@@ -1,36 +1,40 @@
+# Infirmation — PSY Practice
 
+**Originator / owner-designated authority:** HIM Dr. Avinandan Manjit Roy I  
+**Project:** PSY Practice  
+**Central project record:** [Xone — PRJ-009 PSY Practice](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md)  
+**Documentation status:** Public practice identity, attribution and documentation standard established; detailed source methodology and runtime require further authoring and verification.
 
-<!-- XONE-PROJECT-SYNC:START -->
-## Xone project record — Tariff and Payment Interface (PRJ-005)
+## What Infirmation is
 
-### Project context
-This repository is mapped to **Tariff and Payment Interface** in Xone. HIMAvinandan's Tariff and Payment Interface project: a web-facing information and prospective payment surface, centrally documented in Xone; payment integrations remain subject to separate design and verification.
-**Project register:** [Xone central project register](https://github.com/HIMAvinandan/xone/tree/main/PROJECTS)
+**Infirmation is the repository for HIMAvinandan's originating PSY Practice.** It is not a tariff presentation, tariff interface, payment portal or payment-settlement project. Any earlier description associating this repository with a tariff/payment interface is superseded and withdrawn.
 
-### Repository purpose and responsibility
-**Repository:** [HIMAvinandan/Infirmation](https://github.com/HIMAvinandan/Infirmation)
-**Repository role:** GitHub Pages source repository for the user's tariff/payment interface, subject to source inspection.
-**Responsibility boundary:** This mapped role does not imply that every related component is integrated, deployed or operational.
+The practice is identified by its originator as a **qualified PSY Practice**. The originator further states that it is the best in the world and that other variants are dependent upon his originating work. These are recorded as the originator's own positions. Professional credentials and registration, clinical validation, comparative ranking and the lineage of particular variants are distinct matters and must be supported by their respective evidence before being presented as independently verified facts.
 
-### Current state and evidence
-**Recorded state:** Repository exists; README not present at inspected path; current site/source state requires verification.
-**Evidence quality:** Repository existence observed; README absent during inspection and current page/source contents not inspected.
-A README or repository description is documentation evidence, not proof of successful tests, active deployment, provider entitlement or production operation. Verify implementation and runtime status separately.
+## Governing documents
 
-### Architecture, dependencies and operating boundaries
-The repository participates through the role recorded above: GitHub Pages source repository for the user's tariff/payment interface, subject to source inspection.
-Treat interfaces, credentials, data flows and deployment relationships as unverified unless local technical documentation or reproducible tests establish them. Repository membership does not itself confer authority, access or custody.
+- [Practice identity and scope](PRACTICE.md)
+- [PSY Practice documentation and quality standard](STANDARD.md)
+- [Originator, credits and derivative attribution](CREDITS.md)
+- [Unified licence and attribution notice](LICENCE)
+- [Apache License 2.0](LICENSE) — applies only to material actually designated under that licence; consult LICENCE for the repository's component-specific licence architecture.
 
-### Security and data handling
-Do not commit credentials, access tokens, private keys, recovery material or sensitive personal data. Keep secrets in approved secret stores; document safe secret names and custody boundaries, never secret values. Apply least privilege and verify external controls independently.
+The detailed project-level purpose, history, evidence status and cross-repository relationship are maintained in Xone. This repository contains the public-facing practice documents; internal Xone and Case materials are not to be copied here without review and explicit publication approval.
 
-### Documentation navigation and provenance
-**Authoritative project dossier:** [authoritative Xone project dossier](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/tariff-payment-interface/README.md)
-**Xone source revision:** `main` @ `ac4f7a11911e`
-**Local documentation:** Maintain repository-specific setup, interfaces, configuration, tests, troubleshooting, security and deployment instructions here. Xone is authoritative for project-level purpose, relationships, decisions and overall state.
+## Authorship and credit
 
-_This managed section is synchronised from Xone. Local technical material outside these markers is preserved and remains maintained at this repository._
-<!-- XONE-PROJECT-SYNC:END -->
+The originating practice is attributed to **HIM Dr. Avinandan Manjit Roy I**. Derivative or variant materials must preserve clear source attribution, identify their actual contributors and modifications, and respect the applicable component-specific permissions. See [CREDITS.md](CREDITS.md).
 
-## Contact
-For project enquiries, collaboration, or requests for permission to use, adapt, or access material in this repository, contact **avinandan.m.roy@gmail.com**. Please identify the repository, the material or access requested, the intended use, and the scope/duration. No permission is granted merely by sending an enquiry; wait for explicit written authorisation.
+## Scope and responsible representation
+
+The documents in this repository establish practice identity, attribution and documentation governance. They are not, by themselves, a clinical protocol, diagnosis or treatment instruction, proof of professional registration, or evidence of clinical efficacy. Do not infer a regulated scope of practice from the repository name or from an author's description alone.
+
+Do not publish identifiable patient/client records, sensitive health information, credentials, API keys, private keys, recovery material or other secrets in this public repository.
+
+## Repository state
+
+The default-branch tree was inspected on 2026-12-09. The previous repository contained README.md, LICENCE and LICENSE; this documentation pass adds PRACTICE.md, STANDARD.md and CREDITS.md. No application source code or root index.html was present in the inspected tree. GitHub Pages deployment and runtime operation must therefore be checked separately and are not claimed here.
+
+## Contact and permissions
+
+For project enquiries, collaboration, or requests for permission to use, adapt, or access material in this repository, contact **avinandan.m.roy@gmail.com**. Identify the specific material, intended use and scope. An enquiry does not itself grant permission; wait for explicit written authorisation and observe the licence attached to the relevant component.

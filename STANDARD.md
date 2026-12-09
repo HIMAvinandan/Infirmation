@@ -1,14 +1,14 @@
-# PSY Practice — Documentation and Quality Standard
+# Ordinal PSY Practice of the Ordinal Superior — Documentation and Quality Standard
 
-**Authority:** Originator-designated PSY Practice documentation standard  
-**Originator:** HIM Dr. Avinandan Manjit Roy I  
+**Authority:** Ordinal Superior-designated PSY Practice documentation standard  
+**Originator / Ordinal Superior:** HIM Dr. Avinandan Manjit Roy I  
 **Version:** 0.1.0-draft  
 **Scope:** Identity, documentation quality, provenance, attribution, evidence and governance  
 **Important boundary:** This is not a clinical protocol, professional licence or regulatory approval.
 
 ## 1. Purpose
 
-This standard establishes how the PSY Practice is to be described, documented, attributed, versioned and evaluated. It is intended to protect the integrity of the originating practice, make its actual scope intelligible, preserve credit, and prevent unsupported claims from being confused with verified facts.
+This standard establishes how the Ordinal PSY Practice is to be described, documented, attributed, versioned and evaluated. It is intended to protect the integrity of the originating Ordinal PSY Practice, make its actual scope intelligible, preserve credit, and prevent unsupported claims from being confused with verified facts.
 
 ## 2. Originating authority and attribution
 

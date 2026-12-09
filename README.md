@@ -1,27 +1,27 @@
-# Infirmation — PSY Practice
+# Infirmation — Ordinal PSY Practice of the Ordinal Superior
 
 **Originator / owner-designated authority:** HIM Dr. Avinandan Manjit Roy I  
-**Project:** PSY Practice  
-**Central project record:** [Xone — PRJ-009 PSY Practice](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md)  
+**Project:** Ordinal PSY Practice of the Ordinal Superior  
+**Central project record:** [Xone — PRJ-009 — Ordinal PSY Practice of the Ordinal Superior](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md)  
 **Documentation status:** Public practice identity, attribution and documentation standard established; detailed source methodology and runtime require further authoring and verification.
 
 ## What Infirmation is
 
-**Infirmation is the repository for HIMAvinandan's originating PSY Practice.** It is not a tariff presentation, tariff interface, payment portal or payment-settlement project. Any earlier description associating this repository with a tariff/payment interface is superseded and withdrawn.
+**Infirmation is the public repository for the Ordinal PSY Practice of the Ordinal Superior**, originating with HIM Dr. Avinandan Manjit Roy I, the Ordinal Superior. This is the repository's governing identity. The previous tariff/payment description was an erroneous classification and is superseded.
 
-The practice is identified by its originator as a **qualified PSY Practice**. The originator further states that it is the best in the world and that other variants are dependent upon his originating work. These are recorded as the originator's own positions. Professional credentials and registration, clinical validation, comparative ranking and the lineage of particular variants are distinct matters and must be supported by their respective evidence before being presented as independently verified facts.
+The practice is identified by its originator as a **qualified Ordinal PSY Practice**. The originator further states that it is the best in the world and that other variants are dependent upon his originating work. These are recorded as the originator's own positions. Professional credentials and registration, clinical validation, comparative ranking and the lineage of particular variants are distinct matters and must be supported by their respective evidence before being presented as independently verified facts.
 
 <!-- XONE-PROJECT-SYNC:START -->
-## Xone project record — PSY Practice (PRJ-009)
+## Xone project record — Ordinal PSY Practice of the Ordinal Superior (PRJ-009)
 
 ### Project context
-This repository is mapped to **PSY Practice** in Xone. Infirmation is the public documentation repository for HIMAvinandan's originating PSY Practice. It is not a tariff presentation, tariff interface, payment portal or settlement project.
+This repository is mapped to **PSY Practice** in Xone. Infirmation is the public documentation repository for HIMAvinandan's Ordinal PSY Practice of the Ordinal Superior. It is not a tariff presentation, tariff interface, payment portal or settlement project.
 
 **Project register:** [Xone central project register](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/README.md)
 
 ### Repository purpose and responsibility
 **Repository:** [HIMAvinandan/Infirmation](https://github.com/HIMAvinandan/Infirmation)  
-**Repository role:** Public practice identity, scope, documentation standard and attribution records for the owner-designated PSY Practice.  
+**Repository role:** Public practice identity, scope, documentation standard and attribution records for the Ordinal Superior's originating PSY Practice.  
 **Responsibility boundary:** This mapping does not establish that clinical protocols, application code, deployment, professional registration or clinical validation are implemented or verified.
 
 ### Current state and evidence
@@ -29,7 +29,7 @@ This repository is mapped to **PSY Practice** in Xone. Infirmation is the public
 **Evidence quality:** Repository files and tree observed; practice identity, qualification, origin and comparative-quality statements are owner-stated; deployment, professional-regulatory status, clinical validation and specific derivative lineages remain unverified.
 
 ### Architecture, dependencies and operating boundaries
-Xone maintains the authoritative project dossier at [PRJ-009 — PSY Practice](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md). Public practice documents remain in this repository. Internal Xone and Case specifications must remain in their controlled repositories unless an approved public derivative is prepared.
+Xone maintains the authoritative project dossier at [PRJ-009 — Ordinal PSY Practice of the Ordinal Superior](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/psy-practice/README.md). Public practice documents remain in this repository. Internal Xone and Case specifications must remain in their controlled repositories unless an approved public derivative is prepared.
 
 ### Security and data handling
 Treat this repository as public. Do not commit credentials, access tokens, private keys, recovery material, identifiable patient/client records or sensitive health data. Keep confidential Xone and Case source material private. Preserve the distinct component-specific licensing notices in LICENCE and LICENSE.
@@ -44,8 +44,8 @@ _This managed section is synchronised from Xone. Local technical and practice do
 
 ## Governing documents
 
-- [Practice identity and scope](PRACTICE.md)
-- [PSY Practice documentation and quality standard](STANDARD.md)
+- [Ordinal PSY Practice identity and scope](PRACTICE.md)
+- [Ordinal Ordinal PSY Practice documentation and quality standard](STANDARD.md)
 - [Originator, credits and derivative attribution](CREDITS.md)
 - [Unified licence and attribution notice](LICENCE)
 - [Apache License 2.0](LICENSE) — applies only to material actually designated under that licence; consult LICENCE for the repository's component-specific licence architecture.

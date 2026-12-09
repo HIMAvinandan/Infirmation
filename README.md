@@ -15,7 +15,7 @@ The practice is identified by its originator as a **qualified Ordinal PSY Practi
 ## Xone project record — Ordinal PSY Practice of the Ordinal Superior (PRJ-009)
 
 ### Project context
-This repository is mapped to **PSY Practice** in Xone. Infirmation is the public documentation repository for HIMAvinandan's Ordinal PSY Practice of the Ordinal Superior. It is not a tariff presentation, tariff interface, payment portal or settlement project.
+This repository is mapped to **the Ordinal PSY Practice of the Ordinal Superior** in Xone. Infirmation is the public documentation repository for the Ordinal Superior's originating practice.
 
 **Project register:** [Xone central project register](https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/README.md)
 
@@ -44,8 +44,8 @@ _This managed section is synchronised from Xone. Local technical and practice do
 
 ## Governing documents
 
-- [Ordinal PSY Practice identity and scope](PRACTICE.md)
-- [Ordinal Ordinal PSY Practice documentation and quality standard](STANDARD.md)
+- [Practice identity and scope](PRACTICE.md)
+- [Ordinal PSY Practice documentation and quality standard](STANDARD.md)
 - [Originator, credits and derivative attribution](CREDITS.md)
 - [Unified licence and attribution notice](LICENCE)
 - [Apache License 2.0](LICENSE) — applies only to material actually designated under that licence; consult LICENCE for the repository's component-specific licence architecture.
